@@ -1,32 +1,44 @@
-[![Kotha Sri Suhas · Software Engineer](./banner.jpg)](https://ksrisuhas.github.io/)
+[![Kotha Sri Suhas · Software engineer working on backend systems and applied AI · Open portfolio](./banner.jpg)](https://ksrisuhas.vercel.app/)
 
-[**Portfolio**](https://ksrisuhas.github.io/) &nbsp; · &nbsp; [**Résumé**](https://ksrisuhas.github.io/Kotha_Sri_Suhas_Resume.pdf) &nbsp; · &nbsp; [**LinkedIn**](https://linkedin.com/in/suhas-kotha) &nbsp; · &nbsp; [**Email**](mailto:suhaskotha2005@gmail.com)
+<p align="center">
+  <a href="https://ksrisuhas.vercel.app/"><strong>ksrisuhas.vercel.app ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://ksrisuhas.vercel.app/Kotha_Sri_Suhas_Resume.pdf"><strong>Résumé</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/suhas-kotha/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="mailto:suhaskotha2005@gmail.com">Email</a>
+</p>
 
-I build backend systems and AI applications. During my internship at **CXR**, I worked on a problem familiar to anyone who’s debugged the same issue twice. How can a developer find a teammate’s fix when they describe the bug in completely different words?
+I’m **Suhas**, a final-year computer science student at **GITAM University** in Visakhapatnam. I build search tools for developers and backend services in Python and Java. I’m open to **software engineering internships and 2027 graduate roles**.
 
-I built a Unity Editor tool for recording fixes and a search pipeline that retrieves relevant notes and documentation for a local language model.
+**9.69/10 CGPA** · Top 10 in CSE · AI/ML lead at ACM GITAM · <!-- solves -->[512 LeetCode problems](https://leetcode.com/u/GV2023000519/), including 77 Hard<!-- end solves -->
 
-**GITAM University · B.Tech CSE ’27 · 9.69/10 CGPA · Top 10 in CSE**
+## How do you find a fix you can’t name?
 
-I lead AI/ML at GITAM’s ACM chapter and have solved <!-- solves -->[512 LeetCode problems](https://leetcode.com/u/GV2023000519/), including 77 Hard<!-- end solves -->.
+During my **AI software engineering internship at CXR**, I built a [Unity Editor extension](https://github.com/ksrisuhas/CXR_AI) that lets developers search in their own words. A question like *“Why did my material turn pink?”* can surface a teammate’s shader fix alongside the relevant manual page.
 
-I’m based in Visakhapatnam, India, and open to software engineering internships and 2027 graduate roles.
+[![The Unity extension searches team fixes and documentation separately, merges the ranked results and sends the best matches to a local model.](./retrieval.svg)](https://github.com/ksrisuhas/CXR_AI/blob/master/Backend/main.py#L138-L265)
 
-## A tour of my code
+A two-line fix and a manual page can have very different similarity scores. I use pgvector to rank each collection separately, then merge the results by position in FastAPI. If the evidence is too weak, the API leaves the source list empty.
 
-| Project | Engineering decision | Start here |
-| --- | --- | --- |
-| [**CXR Knowledge Assistant**](https://github.com/ksrisuhas/CXR_AI) | Rank team notes and document passages separately, then combine the results using reciprocal rank fusion. | [Search endpoint](https://github.com/ksrisuhas/CXR_AI/blob/master/Backend/main.py) |
-| [**MatchMind AI**](https://github.com/ksrisuhas/MatchMind-AI) | Keep a cricket match report useful when one of five specialist agents times out. | [Agent manager](https://github.com/ksrisuhas/MatchMind-AI/blob/main/orchestrator/agent_manager.py) · [Test script](https://github.com/ksrisuhas/MatchMind-AI/blob/main/tests/test_manager.py) |
-| [**CrisisSync**](https://github.com/ksrisuhas/Crisis-Sync) | Validate incident updates, restrict deletion to admins and broadcast changes to connected dashboards. | [Incident routes](https://github.com/ksrisuhas/Crisis-Sync/blob/main/backend/src/routes/incidentRoutes.js) |
-| [**Payment API**](https://github.com/ksrisuhas/payment-api) | Model accounts, transfers and transaction history in a Java banking simulation. | [API endpoints](https://github.com/ksrisuhas/payment-api#readme) |
+[See the ranking code](https://github.com/ksrisuhas/CXR_AI/blob/master/Backend/rag_response_engine/rag/retrieval.py#L4-L25) · [Inspect the evidence check](https://github.com/ksrisuhas/CXR_AI/blob/master/Backend/main.py#L249-L265) · [Try the walkthrough](https://ksrisuhas.vercel.app/#projects)
 
-[Explore the interactive project walkthroughs](https://ksrisuhas.github.io/#projects)
+## Selected projects
 
-## Tools I use
+### [MatchMind AI](https://github.com/ksrisuhas/MatchMind-AI) · Cricket analysis
 
-- **Backend** — Java, Spring Boot, Python, FastAPI, Node.js, Express
-- **Data and retrieval** — PostgreSQL, pgvector, MySQL, MongoDB, Ollama
-- **Clients and testing** — React, Unity, C#, Streamlit, Pytest, Postman
+An early version sent only the first five batters to the model. That left out the top scorer in a test chase where the sixth batter made **65 runs**. I added a regression test for that case. Python calculates the match figures, and each specialist’s analysis links back to the scorecard.
 
-I also enjoy explaining what I learn. At CHITTI, I wrote **12+ learning modules and 20+ tutorials** for students at GITAM.
+[Read a sample report](https://github.com/ksrisuhas/MatchMind-AI/blob/main/docs/examples/report.md) · [Explore the tests](https://github.com/ksrisuhas/MatchMind-AI/blob/main/docs/evaluation.md) · [See how agents handle timeouts](https://github.com/ksrisuhas/MatchMind-AI/blob/main/orchestrator/agent_manager.py#L58-L90)
+
+### [CrisisSync](https://github.com/ksrisuhas/Crisis-Sync) · Real-time incident response
+
+Hotel staff report a leak, the security team assigns a responder, and both can follow the repair across connected dashboards. The Node.js API [validates updates and restricts deletion to admins](https://github.com/ksrisuhas/Crisis-Sync/blob/main/backend/src/routes/incidentRoutes.js#L41-L64). Socket.IO keeps the dashboards in sync.
+
+### [Payment API](https://github.com/ksrisuhas/payment-api) · Java and Spring Boot
+
+I built a banking simulation to explore how an API handles transfers between accounts. The [REST endpoints](https://github.com/ksrisuhas/payment-api#readme) cover account creation, transfer validation and transaction history in MySQL.
+
+---
+
+I also teach and write. At **CHITTI**, I wrote **12+ learning modules and 20+ tutorials** for GITAM students. Today I lead AI and machine learning activities for our ACM chapter.
+
+[**Explore my portfolio →**](https://ksrisuhas.vercel.app/) &nbsp; · &nbsp; [Get in touch](mailto:suhaskotha2005@gmail.com)

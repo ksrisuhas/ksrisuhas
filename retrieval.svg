@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="204" viewBox="0 0 960 204" role="img" aria-labelledby="title desc">
+  <title id="title">CXR local search in Unity</title>
+  <desc id="desc">A Unity query searches saved fixes and manuals in parallel. Rank fusion combines both lists before a local model drafts an answer.</desc>
+  <defs>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="1" fill="#526181" opacity=".48"/>
+    </pattern>
+    <path id="routes" d="M156 102H205Q217 102 217 90V64Q217 52 229 52H277 M156 102H205Q217 102 217 114V140Q217 152 229 152H277 M471 52H508Q520 52 520 64V90Q520 102 532 102H574 M471 152H508Q520 152 520 140V114Q520 102 532 102H574 M666 102H790"/>
+    <style>
+      text { font: bold 23px Arial, sans-serif; fill:#f6f5f0; text-anchor:middle }
+      .pulse { stroke-dasharray:10 170; animation:send 3s linear infinite }
+      @keyframes send { to {stroke-dashoffset:-180} }
+      @media (prefers-reduced-motion: reduce) { .pulse {animation:none} }
+    </style>
+  </defs>
+  <rect width="960" height="204" rx="14" fill="#141b2b"/>
+  <rect width="960" height="204" rx="14" fill="url(#dots)"/>
+  <g fill="none" stroke-width="4" stroke-linecap="round">
+    <use href="#routes" stroke="#5574be"/>
+    <use class="pulse" href="#routes" stroke="#9bf7c1"/>
+    <path d="M261 44l10 8-10 8m0 84 10 8-10 8M558 94l10 8-10 8m198-16 10 8-10 8" stroke="#a8bcff"/>
+  </g>
+  <g stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <rect x="57" y="43" width="100" height="89" rx="10" fill="#3458e9" stroke="#9db3ff"/>
+    <path d="M59 66H155" stroke="#9db3ff"/>
+    <path d="M70 55h2m10 0h2m10 0h2M82 84l15 13-15 13m25 0h18" fill="none" stroke="#fff"/>
+    <g fill="#22304c" stroke="#6486e6" stroke-width="2">
+      <rect x="278" y="22" width="192" height="60" rx="9"/>
+      <rect x="278" y="122" width="192" height="60" rx="9"/>
+    </g>
+    <path d="M300 51l8 8 16-17m-24 102h24m-24 8h24m-24 8h15" fill="none" stroke="#9bf7c1"/>
+    <path d="M576 103l44 22 44-22v15l-44 22-44-22Z" fill="#3458e9" stroke="#91abff"/>
+    <path d="M576 82l44 22 44-22v15l-44 22-44-22Z" fill="#6486ff" stroke="#b7cbff"/>
+    <path d="M576 76l44-22 44 22-44 22Z" fill="#edf1ff" stroke="#edf1ff"/>
+    <rect x="789" y="43" width="104" height="87" rx="12" fill="#dcd8cb" stroke="#f6f5f0"/>
+    <rect x="801" y="54" width="80" height="58" rx="8" fill="#101924"/>
+    <path d="M825 71v12m32-12v12m-30 7v5h7v4h14v-4h7v-5" stroke="#9bf7c1" stroke-width="6" stroke-linecap="butt" fill="none"/>
+    <path d="M806 121h28m34 0h7" stroke="#214bd5"/>
+  </g>
+  <text x="107" y="171">Unity query</text>
+  <text x="393" y="60">Team fixes</text>
+  <text x="393" y="160">Manuals</text>
+  <text x="620" y="171">Rank fusion</text>
+  <text x="841" y="171">Local answer</text>
+</svg>

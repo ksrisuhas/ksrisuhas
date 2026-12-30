@@ -8,7 +8,7 @@ I built a Unity Editor tool for recording fixes and a search pipeline that retri
 
 **GITAM University · B.Tech CSE ’27 · 9.69/10 CGPA · Top 10 in CSE**
 
-I lead AI/ML at GITAM’s ACM chapter and have solved [512 LeetCode problems](https://leetcode.com/u/GV2023000519/), including 77 Hard.
+I lead AI/ML at GITAM’s ACM chapter and have solved <!-- solves -->[512 LeetCode problems](https://leetcode.com/u/GV2023000519/), including 77 Hard<!-- end solves -->.
 
 I’m based in Visakhapatnam, India, and open to software engineering internships and 2027 graduate roles.
 

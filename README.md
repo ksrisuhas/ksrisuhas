@@ -9,7 +9,7 @@
 
 I’m **Suhas**, a final-year computer science student at **GITAM University** in Visakhapatnam. I build search tools for developers and backend services in Python and Java. I’m open to **software engineering internships and 2027 graduate roles**.
 
-**9.69/10 CGPA** · Top 10 in CSE · AI/ML lead at ACM GITAM · <!-- solves -->[514 LeetCode problems](https://leetcode.com/u/GV2023000519/), including 77 Hard<!-- end solves -->
+**9.69/10 CGPA** · Top 10 in CSE · AI/ML lead at ACM GITAM · <!-- solves -->[515 LeetCode problems](https://leetcode.com/u/GV2023000519/), including 77 Hard<!-- end solves -->
 
 ## How do you find a fix you can’t name?
 
